@@ -1,0 +1,10 @@
+# secrets and local state never go in the repository
+*.keypair.json
+keypair*.json
+wallet*.json
+credentials
+.env
+.makefun/cron-state.json
+__pycache__/
+*.pyc
+out/
